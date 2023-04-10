@@ -1,0 +1,1 @@
+Ik heb de Figma workshop bijgewoond van Wes Oudshoorn, hij vertelde een hele hoop tips en tools die toegepast konden worden in Figma. Zelf heb ik hier en daar al wat gewerkt met Figma dus het was handig dat ik er meer over kon leren. 
