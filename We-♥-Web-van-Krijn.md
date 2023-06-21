@@ -1,0 +1,1 @@
+We ♥ Web van Krijn, hij liet zien wat hij heeft gemaakt in zijn vrije tijd wat zijn twee hobby's frontend en badminton combineerd. Hij heeft een scoreboard gemaakt voor zijn badminton club omdat er nog geen goed digitaal systeem was om de scores bij te houden. In deze We ♥ Web liet hij zien hoe het in elkaar zat en hoe het in het echt werd toegepast. 
